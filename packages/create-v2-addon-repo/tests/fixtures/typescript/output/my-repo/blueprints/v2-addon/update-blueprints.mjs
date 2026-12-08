@@ -1,12 +1,11 @@
 #!/usr/bin/env node
 'use strict';
 
-// eslint-disable-next-line import-x/default
 import gitDiffApply from 'git-diff-apply';
 import yargs from 'yargs';
 import { hideBin } from 'yargs/helpers';
 
-const CURRENT_VERSION = '4.5.0';
+const CURRENT_VERSION = '4.6.0';
 
 async function updateBlueprints({ from, to }) {
   const startTag = from;

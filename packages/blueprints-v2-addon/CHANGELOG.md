@@ -1,5 +1,15 @@
 # blueprints-v2-addon
 
+## 4.6.0
+
+### Minor Changes
+
+- [#153](https://github.com/ijlee2/create-v2-addon-repo/pull/153) Updated blueprints (replaced eslint config packages) ([@ijlee2](https://github.com/ijlee2))
+
+### Patch Changes
+
+- [#152](https://github.com/ijlee2/create-v2-addon-repo/pull/152) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 4.5.0
 
 ### Minor Changes
